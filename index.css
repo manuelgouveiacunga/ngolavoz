@@ -5,12 +5,13 @@
 
 body {
   background: linear-gradient(135deg, #ffb700, #ff6b00);
-  color: #f2e6e6ff;
+  color: #fff;
   display: flex;
   justify-content: center;
   align-items: center;
   height: 100vh;
   margin: 0;
+  flex-direction: column;
 }
 
 .container {
@@ -29,10 +30,11 @@ h1 {
   font-size: 1.8rem;
   margin-bottom: 1rem;
   letter-spacing: 1px;
+  color: #ffffffff;
 }
 
 h1 span {
-  color: #000000ff;
+  color: #ffda7b;
 }
 
 input,
@@ -52,7 +54,7 @@ input,
 select,
 input[type="range"] {
   background: rgba(255, 255, 255, 0.2);
-  color: #000000ff;
+  color: #fff;
 }
 
 button {
@@ -71,7 +73,6 @@ button:hover {
 label {
   font-size: 0.9rem;
   opacity: 0.8;
-  color: #000000ff;
 }
 
 @keyframes fadeIn {
@@ -83,4 +84,61 @@ label {
     opacity: 1;
     transform: translateY(0);
   }
+}
+
+.wave-container {
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+  height: 60px;
+  margin-top: 1rem;
+  gap: 6px;
+}
+
+.bar {
+  width: 6px;
+  height: 10px;
+  background: #fff;
+  border-radius: 10px;
+  animation: sound 1s ease-in-out infinite;
+  transform-origin: bottom;
+  opacity: 0.8;
+}
+
+@keyframes sound {
+  0% {
+    height: 10px;
+  }
+  50% {
+    height: 50px;
+  }
+  100% {
+    height: 10px;
+  }
+}
+
+.paused .bar {
+  animation-play-state: paused;
+}
+
+.bar:nth-child(1) {
+  animation-delay: 0s;
+}
+.bar:nth-child(2) {
+  animation-delay: 0.1s;
+}
+.bar:nth-child(3) {
+  animation-delay: 0.2s;
+}
+.bar:nth-child(4) {
+  animation-delay: 0.3s;
+}
+.bar:nth-child(5) {
+  animation-delay: 0.4s;
+}
+.bar:nth-child(6) {
+  animation-delay: 0.5s;
+}
+.bar:nth-child(7) {
+  animation-delay: 0.6s;
 }

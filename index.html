@@ -8,22 +8,30 @@
   <title>NgolaVoz</title>
 </head>
 <body>
-
   <div class="container">
-    <h1><span>NgolaVoz</span></h1>
+    <h1>NgolaVoz</h1>
     <input type="text" id="text" placeholder="Escreve aqui e ouve a voz..." />
 
-    <label for="voice">Voz:</label>
+    <label for="voice">Selecione a Voz:</label>
     <select id="voice"></select>
 
-    <label for="rate">Velocidade:</label>
+    <label for="rate">Velocidade da voz:</label>
     <input type="range" id="rate" min="0.5" max="2" value="1" step="0.1">
 
-    <label for="pitch">Tom:</label>
+    <label for="pitch">Tom da voz:</label>
     <input type="range" id="pitch" min="0" max="2" value="1" step="0.1">
 
     <button id="speakBtn">🔊 Falar</button>
-    
+
+    <div class="wave-container paused" id="wave">
+      <div class="bar"></div>
+      <div class="bar"></div>
+      <div class="bar"></div>
+      <div class="bar"></div>
+      <div class="bar"></div>
+      <div class="bar"></div>
+      <div class="bar"></div>
+    </div>
   </div>
 </body>
 </html>

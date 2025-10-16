@@ -5,7 +5,7 @@ Desenvolvido com HTML, CSS e JavaScript, o projeto usa a **Web Speech API** para
 
 ## 🌍 Demonstração
 Acede ao projeto online:  
-[text](https://manuelgouveiacunga.github.io/ngolavoz/)
+[NgolaVoz.com](https://manuelgouveiacunga.github.io/ngolavoz/)
 
 ## 🧠 Funcionalidades
 - Conversão de texto para voz usando a **Web Speech API**.  

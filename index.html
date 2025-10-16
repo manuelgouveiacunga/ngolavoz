@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="index.css" />
+    <script defer src="index.js"></script>
+  <title>NgolaVoz</title>
+</head>
+<body>
+
+  <div class="container">
+    <h1><span>NgolaVoz</span></h1>
+    <input type="text" id="text" placeholder="Escreve aqui e ouve a voz..." />
+
+    <label for="voice">Voz:</label>
+    <select id="voice"></select>
+
+    <label for="rate">Velocidade:</label>
+    <input type="range" id="rate" min="0.5" max="2" value="1" step="0.1">
+
+    <label for="pitch">Tom:</label>
+    <input type="range" id="pitch" min="0" max="2" value="1" step="0.1">
+
+    <button id="speakBtn">🔊 Falar</button>
+    
+  </div>
+</body>
+</html>
